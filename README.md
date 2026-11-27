@@ -1,0 +1,1 @@
+# uzakay-sunucu
